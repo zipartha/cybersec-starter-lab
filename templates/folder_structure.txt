@@ -1,0 +1,28 @@
+Copy this layout into your selected workspace folder. Start with 00_Profile/ and add the rest as you go.
+
+CyberLab/
+├── 00_Profile/
+│   ├── AUDIT_TRAIL.md
+│   ├── HOURS_LEDGER.csv
+│   ├── SKILLS_MATRIX.csv
+│   ├── CERT_PROGRESS.md
+│   ├── TIMELINE.md
+│   └── WeeklyReports/
+├── 01_Certs/
+│   └── <CertName>/
+│       ├── study_guide.md
+│       ├── quick_reference.md
+│       ├── practice_questions.md
+│       └── flashcards/
+├── 02_Projects/
+│   └── <project_name>/
+├── 03_Frameworks/
+│   └── <topic>/
+├── 04_Tools/
+│   └── playbooks/
+├── 05_Detections/
+│   └── drafts/
+├── 08_Interviews/
+│   └── qbank.md
+└── 11_Intel/
+    └── strategic/
