@@ -1,0 +1,25 @@
+# ---- Keep personal lab data private ----
+# This template ships with blank files. If you fill them with real data,
+# keep your working lab in a SEPARATE private folder, or uncomment the
+# lines below to stop git from ever committing your filled-in copies.
+# my-lab/
+# **/*_personal.*
+# **/*_private.*
+
+# ---- OS / editor noise ----
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+
+# ---- Secret-leak sources — never commit these ----
+.env
+.env.*
+*.key
+*.pem
+*.p12
+credentials.*
+secrets.*
+*.token
